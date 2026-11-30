@@ -67,7 +67,7 @@ baseline year of data that will be used in the scenario.
 You will also be required to selec the ['horizon' year](/user_guide/FAQ.qmd#which-year-should-be-selected-as-the-horizon-year) - this is the financial 
 year whose activity you will be planning for.
 
-![Select your Trust, baseline and horizon years](/resources/inputs_year_selection.png){width=50%}
+![Select your Trust, baseline and horizon years](/resources/inputs_year_selection.png){width=50% fig-cap="Screenshot of the year selection form. The form contains controls for selecting a Trust, a baseline year and a horizon year, which determine the organisation and time period used in the analysis."}
 
 #### 3. Give the scenario a name
 
